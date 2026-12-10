@@ -9,7 +9,7 @@ public class LearningCurve : MonoBehaviour
     // Start is called befor the first frame update
     void Start()
     {
-        Debug.log(30 + 1);
+        Debug.Log(30 + 1);
 
         Debug.Log(currentAge + 1);
     }
