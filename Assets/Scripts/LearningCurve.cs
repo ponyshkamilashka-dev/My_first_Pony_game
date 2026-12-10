@@ -6,12 +6,12 @@ public class LearningCurve : MonoBehaviour
 {
     void Start()
     {
-        int characterLevel = 100;
-        YourHero("Herochick", characterLevel);
+        string whatCat = "My cat is dog";
+        MyCat("No, is cat", whatCat);
     }
 
-    public void YourHero(string name, int level)
+    public void MyCat(string cat, string dog)
     {
-        Debug.LogFormat("Your Hero is {0} with Level - {1}", name, level);
+        Debug.LogFormat("Your pet - cat, but {0}, {1}", dog, cat);
     }
 }
