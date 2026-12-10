@@ -5,14 +5,15 @@ using UnityEngine;
 public class LearningCurve : MonoBehaviour
 {
     public int currentAge = 30;
+    public int addedAge = 1;
 
     void Start()
     {
-        Debug.Log(30 + 1);
-        Debug.Log(currentAge + 1);
+        ComputeAge();
     }
-    void Update()
-    {
 
+    void ComputeAge()
+    {
+        Debug.Log(currentAge + addedAge);
     }
 }
