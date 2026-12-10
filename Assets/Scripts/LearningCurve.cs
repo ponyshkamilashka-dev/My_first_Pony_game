@@ -4,22 +4,14 @@ using UnityEngine;
 
 public class LearningCurve : MonoBehaviour
 {
-    private int currentAge = 30;
-    public int addedAge = 1;
-    public float firstNumber = 3.5f;
-    public string myName = "PonyshkaMilashka";
-    public bool p = false;
-
     void Start()
     {
-        ComputeAge();
+        int characterLevel = 100;
+        YourHero("Herochick", characterLevel);
     }
 
-    /// <summary>
-    /// Computes a modify
-    /// </summary>
-    void ComputeAge()
+    public void YourHero(string name, int level)
     {
-        Debug.Log(currentAge + addedAge);
+        Debug.LogFormat("Your Hero is {0} with Level - {1}", name, level);
     }
 }
