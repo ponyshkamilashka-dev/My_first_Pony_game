@@ -4,18 +4,32 @@ using UnityEngine;
 
 public class LearningCurve : MonoBehaviour
 {
-    public string nameWrite = "Strong";
-    public bool salvation = false;
+    public bool pureOfHeart = true;
+    public bool hasSecretIncantation = false;
+    public string rareItem = "RAR";
+
+    public void OpenTreasureChamber()
+    {
+        if (pureOfHeart && rareItem == "RAR")
+        {
+            if (!hasSecretIncantation)
+            {
+                Debug.Log("hasSecretIncantation is false");
+            }
+            else
+            {
+                Debug.Log("hasSecretIncantation is true");
+            }
+
+        }
+        else
+        {
+            Debug.Log("pureOfHeart is false or rareItem is not RAR");
+        }
+    }
 
     void Start()
     {
-       if(nameWrite != "Stretch")
-        {
-            Debug.Log("This is not Stretch");
-        }
-       if(!salvation)
-        {
-            Debug.Log("This is false, but true");
-        }
+        OpenTreasureChamber();
     }
 }
