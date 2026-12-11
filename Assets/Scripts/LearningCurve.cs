@@ -4,21 +4,18 @@ using UnityEngine;
 
 public class LearningCurve : MonoBehaviour
 {
-    public int currentGold = 10;
+    public string nameWrite = "Strong";
+    public bool salvation = false;
 
     void Start()
     {
-        if(currentGold > 50)
+       if(nameWrite != "Stretch")
         {
-            Debug.Log("Very very good!");
+            Debug.Log("This is not Stretch");
         }
-        else if(currentGold < 15)
+       if(!salvation)
         {
-            Debug.Log("Very very bad!");
-        }
-        else
-        {
-            Debug.Log("This is normal");
+            Debug.Log("This is false, but true");
         }
     }
 }
