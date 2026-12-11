@@ -4,20 +4,21 @@ using UnityEngine;
 
 public class LearningCurve : MonoBehaviour
 {
+    public int currentGold = 10;
+
     void Start()
     {
-        int someNumber = 40;
-        int characterLevel = PlussNumbers(30, someNumber);
-        PlussNumbers(30, someNumber);
-
-        Debug.Log(characterLevel);
-        Debug.Log(PlussNumbers(30, someNumber));
-
-    }
-
-    public int PlussNumbers(int first_num, int second_num)
-    {
-        //Debug.LogFormat("First number is {0}, + second number - {1}", first_num, second_num);
-        return second_num + 60;
+        if(currentGold > 50)
+        {
+            Debug.Log("Very very good!");
+        }
+        else if(currentGold < 15)
+        {
+            Debug.Log("Very very bad!");
+        }
+        else
+        {
+            Debug.Log("This is normal");
+        }
     }
 }
