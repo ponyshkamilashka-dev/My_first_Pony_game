@@ -17,13 +17,21 @@ public class LearningCurve : MonoBehaviour
         int numberOfPotion = itemInventory["Stroke"];
         itemInventory["Stroke"] = 10;
         itemInventory.Add("Poker", 345);
+        Debug.LogFormat("Many items are - {0}", itemInventory.Count);
+
         itemInventory["Morgul"] = 70;
+        Debug.LogFormat("Many items are - {0}", itemInventory.Count);
+
 
         if (itemInventory.ContainsKey("Aspirin"))
         {
             itemInventory["Aspirin"] = 3;
         }
+        else itemInventory.Add("Aspirin", 1035);
+        Debug.LogFormat("Many items are - {0}", itemInventory.Count);
+
 
         itemInventory.Remove("Stroke");
+        Debug.LogFormat("Many items are - {0}", itemInventory.Count);
     }
 }
