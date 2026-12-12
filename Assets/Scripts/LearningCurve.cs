@@ -1,24 +1,16 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SocialPlatforms.Impl;
 
 public class LearningCurve : MonoBehaviour
 {
-    private string characterAction = "Attack";
-
-    void Start()
+    private void Start()
     {
-        switch(characterAction)
-        {
-            case "Heal":
-                Debug.Log("Point one Heal");
-                break;
-            case "Attack":
-                Debug.Log("Point two Attack");
-                break;
-            default:
-                Debug.Log("Point three zero");
-                break;
-        }
+        int[] playerScore = new int[] { 100, 200, 300 };
+        int Score = playerScore[1];
+        playerScore[1] = 1000;
+
+        Debug.Log(playerScore[1]);
     }
 }
