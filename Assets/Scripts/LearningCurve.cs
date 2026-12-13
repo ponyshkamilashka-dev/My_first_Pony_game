@@ -6,32 +6,16 @@ public class LearningCurve : MonoBehaviour
 {
     void Start()
     {
-        Dictionary<string, int> itemInventory = new Dictionary<string, int>()
+        List<string> MyName = new List<string>()
+        { "Matthew", "Pony", "Gruppovich", "Mrlokatan"};
+
+        for (int i = 0; i < MyName.Count; i++)
         {
-            {"Stroke", 5},
-            {"Rake",  99},
-            {"Raven", 333}
-        };
-        Debug.LogFormat("Many items are - {0}", itemInventory.Count);
-
-        int numberOfPotion = itemInventory["Stroke"];
-        itemInventory["Stroke"] = 10;
-        itemInventory.Add("Poker", 345);
-        Debug.LogFormat("Many items are - {0}", itemInventory.Count);
-
-        itemInventory["Morgul"] = 70;
-        Debug.LogFormat("Many items are - {0}", itemInventory.Count);
-
-
-        if (itemInventory.ContainsKey("Aspirin"))
-        {
-            itemInventory["Aspirin"] = 3;
+            Debug.LogFormat("Index - {0}, my name - {1}.", i, MyName[i]);
+            if(MyName[i] == "Pony")
+            {
+                Debug.LogFormat("Cicle add - Pony");
+            }
         }
-        else itemInventory.Add("Aspirin", 1035);
-        Debug.LogFormat("Many items are - {0}", itemInventory.Count);
-
-
-        itemInventory.Remove("Stroke");
-        Debug.LogFormat("Many items are - {0}", itemInventory.Count);
     }
 }
