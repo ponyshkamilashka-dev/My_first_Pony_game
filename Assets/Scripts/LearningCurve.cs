@@ -6,16 +6,24 @@ public class LearningCurve : MonoBehaviour
 {
     void Start()
     {
-        List<string> MyName = new List<string>()
-        { "Matthew", "Pony", "Gruppovich", "Mrlokatan"};
-
-        for (int i = 0; i < MyName.Count; i++)
+        int goldValue = 100;
+        Dictionary<string, int> itemGold = new Dictionary<string, int>()
         {
-            Debug.LogFormat("Index - {0}, my name - {1}.", i, MyName[i]);
-            if(MyName[i] == "Pony")
+            {"Sword", 30},
+            {"Shield",  40},
+            {"Armor", 100}
+        };
+        foreach (KeyValuePair<string, int> myMoney in itemGold)
+        {
+         if(goldValue >= myMoney.Value)
             {
-                Debug.LogFormat("Cicle add - Pony");
+                Debug.LogFormat("You can afford a {0}", myMoney.Key);
             }
+         else
+            {
+                Debug.LogFormat("You can not afford a {0}", myMoney.Key);
+            }
+            
         }
     }
 }
